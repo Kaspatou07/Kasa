@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/Kasa/static/css/main.d855adcf.css",
+    "main.js": "/Kasa/static/js/main.42ac1ad8.js",
+    "static/media/montagne.png": "/Kasa/static/media/montagne.640955dab8c7bff25514.png",
+    "static/media/falaise.png": "/Kasa/static/media/falaise.19221376a0aa2549c135.png",
+    "static/media/LOGOFOOTER.svg": "/Kasa/static/media/LOGOFOOTER.a704cd7679e4c79056dcca5dc733d583.svg",
+    "index.html": "/Kasa/index.html",
+    "static/media/staractive.svg": "/Kasa/static/media/staractive.30b8963e66a47777ef47296f505567be.svg",
+    "static/media/starinactive.svg": "/Kasa/static/media/starinactive.68fd8a1ead5375bd59bb6ae0b633ffd3.svg",
+    "static/media/arrow_back_ios-24px.svg": "/Kasa/static/media/arrow_back_ios-24px.ca7486f73e0f0bd7f853375e245fb63d.svg",
+    "static/media/arrow_back.svg": "/Kasa/static/media/arrow_back.4bfc1589df97b6d9e7c11b5c4b6a7ace.svg",
+    "static/media/arrow_forward.svg": "/Kasa/static/media/arrow_forward.94d32abeadbb84f303b40f3fca94e61c.svg",
+    "main.d855adcf.css.map": "/Kasa/static/css/main.d855adcf.css.map",
+    "main.42ac1ad8.js.map": "/Kasa/static/js/main.42ac1ad8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d855adcf.css",
+    "static/js/main.42ac1ad8.js"
+  ]
+}
