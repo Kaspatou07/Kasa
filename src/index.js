@@ -12,7 +12,7 @@ const rootInstance = createRoot(root);
 
 rootInstance.render(
   <React.StrictMode>
-    <Router>
+    <Router basename={process.env.PUBLIC_URL}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/FicheLogement/:id" element={<FicheLogement />} />
